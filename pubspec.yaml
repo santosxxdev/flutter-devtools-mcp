@@ -1,0 +1,22 @@
+name: flutter_devtools_mcp
+description: >-
+  An MCP server, written in Dart, that gives AI assistants Flutter-aware tools:
+  scaffold widgets, Cubits and data models, and analyze a project's pubspec and
+  structure.
+version: 1.0.0
+repository: https://github.com/santosxxdev/flutter-devtools-mcp
+publish_to: none
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  mcp_dart: ^2.0.0
+  yaml: ^3.1.2
+
+dev_dependencies:
+  lints: ^5.0.0
+  test: ^1.25.0
+
+executables:
+  flutter-devtools-mcp: flutter_devtools_mcp

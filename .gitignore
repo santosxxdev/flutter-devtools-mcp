@@ -1,0 +1,14 @@
+# Dart / Pub
+.dart_tool/
+.packages
+build/
+
+# Compiled output
+*.exe
+*.snapshot
+*.dill
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
